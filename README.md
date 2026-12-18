@@ -55,7 +55,7 @@ A mobile-first platform designed to connect skilled workers with employers and c
 
 ## GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Velbiru&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Velbiru&show_icons=true&theme=github_dark)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Velbiru&layout=compact&theme=github_dark&hide_border=true)
 
