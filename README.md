@@ -65,14 +65,13 @@ A mobile-first platform designed to connect skilled workers with employers and c
 
 ## Contribution Activity
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Velbiru&theme=github-compact&hide_border=true)
+![GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Velbiru&theme=github-compact&hide_border=true&area=true)
 
 ---
 
 ## Connect
 
-- GitHub: [@YOUR_USERNAME](https://github.com/Velbiru)
-
+- GitHub: [@Velbiru](https://github.com/Velbiru)
 ---
 
 *Building, learning, and improving through code.*
